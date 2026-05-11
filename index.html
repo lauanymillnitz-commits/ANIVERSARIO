@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎂 Aniversariantes do Dia</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎂 Aniversariantes do Dia</h1>
+            <p>Cadastre e acompanhe os aniversários</p>
+        </div>
+
+        <!-- Formulário de Cadastro -->
+        <div class="card">
+            <h2>📝 Cadastrar Aniversariante</h2>
+            <div id="mensagem" class="mensagem"></div>
+            
+            <input type="text" id="nome" placeholder="Nome completo" class="input">
+            <input type="date" id="data" class="input">
+            
+            <div class="foto-area">
+                <input type="text" id="fotoUrl" placeholder="URL da foto (ex: https://...)" class="input">
+                <div class="ou">OU</div>
+                <input type="file" id="fotoArquivo" accept="image/*" class="input">
+                <div id="preview" class="preview"></div>
+            </div>
+            
+            <button id="btnCadastrar" class="btn">🎉 Cadastrar</button>
+        </div>
+
+        <!-- Aniversariantes de Hoje -->
+        <div class="card destaque">
+            <h2>🎉 Aniversariantes de Hoje 🎉</h2>
+            <div id="hoje" class="grid-hoje"></div>
+        </div>
+
+        <!-- Todos os Aniversariantes -->
+        <div class="card">
+            <h2>📋 Todos os Aniversariantes</h2>
+            <div id="todos" class="grid-todos"></div>
+        </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+    <script src="firebase.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
